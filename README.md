@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8B04A,100:111827&height=190&section=header&text=Phan%20Nh%E1%BA%ADt%20K%E1%BB%B3%20Anh&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=Software%20%7C%20Android%20%7C%203D%20%7C%20Web&descAlignY=60&descSize=16" alt="Phan Nhật Kỳ Anh — Software, Android, 3D and Web" />
+<img src=".github/profile/header.png" width="100%" alt="Logo and profile header for Phan Nhật Kỳ Anh — Windows, Android, 3D games and Web" />
 
-### Mr.KyAnh
+<h2 align="center"><img src=".github/profile/titles/about.svg" alt="Mr. KyAnh · About" /></h2>
 
 Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**, cùng các sản phẩm web **thương mại và giải trí**.
 
@@ -12,15 +12,16 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 
 ---
 
-### Công nghệ
+<h2 align="center"><img src=".github/profile/titles/stack.svg" alt="Công nghệ · Tech Stack" /></h2>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,kotlin,cs,ts,cpp&theme=dark" alt="Rust, Python, Kotlin, C#, TypeScript, C++" />
 </div>
 
-### GitHub
+<h2 align="center"><img src=".github/profile/titles/github.svg" alt="GitHub · Thống kê" /></h2>
 
 <div align="center">
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=github_dark" alt="Thống kê GitHub" />
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=github_dark" alt="Ngôn ngữ sử dụng theo dung lượng repository" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=gruvbox" alt="Thống kê GitHub" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=gruvbox" alt="Ngôn ngữ phổ biến theo dung lượng repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NhatKyAnhPhan&theme=gruvbox" alt="Biểu đồ hoạt động và đóng góp GitHub" />
 </div>

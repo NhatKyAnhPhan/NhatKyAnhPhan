@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="90" viewBox="0 0 760 90">
+  <title>GitHub · Thống kê</title>
+  <g fill="none" stroke="#E8B04A" stroke-width="1">
+    <path d="M56 35H320M440 35H704" opacity=".55"/>
+    <path d="M320 35l5-5 5 5-5 5zM430 35l5-5 5 5-5 5z" fill="#E8B04A" stroke="none"/>
+  </g>
+  <text x="380" y="45" text-anchor="middle" fill="#E8B04A" font-family="Georgia,serif" font-size="25" font-weight="bold">GH</text>
+  <text x="380" y="76" text-anchor="middle" fill="#9A6B20" font-family="Georgia,serif" font-size="12" letter-spacing="4">G I T H U B  ·  S T A T S</text>
+</svg>
