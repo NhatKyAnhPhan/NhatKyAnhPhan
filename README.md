@@ -26,8 +26,8 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NhatKyAnhPhan/freezing_application"><img src=".github/profile/projects/frostguard-cover.gif" width="100%" alt="Animated FrostGuard cover — Android app manager powered by Shizuku" /></a>
-      <h3><a href="https://github.com/NhatKyAnhPhan/freezing_application">FrostGuard</a> <a href="https://github.com/NhatKyAnhPhan/freezing_application/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/freezing_application?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="FrostGuard GitHub stars" /></a></h3>
+      <a href="https://github.com/NhatKyAnhPhan/FrostGuard"><img src=".github/profile/projects/frostguard-cover.gif" width="100%" alt="Animated FrostGuard cover — Android app manager powered by Shizuku" /></a>
+      <h3><a href="https://github.com/NhatKyAnhPhan/FrostGuard">FrostGuard</a> <a href="https://github.com/NhatKyAnhPhan/freezing_application/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/freezing_application?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="FrostGuard GitHub stars" /></a></h3>
       <p>Quản lý ứng dụng Android qua Shizuku: đóng băng hoặc rã đông từng ứng dụng, đồng thời theo dõi CPU, RAM, pin và nhiệt độ.</p>
       <p>
         <img src="https://img.shields.io/badge/Android_7%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7 and above" />
