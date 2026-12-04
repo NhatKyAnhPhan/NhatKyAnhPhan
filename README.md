@@ -17,8 +17,8 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NhatKyAnhPhan/perfectDS"><img src=".github/profile/projects/perfectds-cover.gif" width="100%" alt="Animated PerfectDS cover — Windows disk and storage manager" /></a>
-      <h3><a href="https://github.com/NhatKyAnhPhan/perfectDS">PerfectDS</a> <a href="https://github.com/NhatKyAnhPhan/perfectDS/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/perfectDS?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="PerfectDS GitHub stars" /></a></h3>
+      <a href="https://github.com/NhatKyAnhPhan/Perfect_DS"><img src=".github/profile/projects/perfectds-cover.gif" width="100%" alt="Animated PerfectDS cover — Windows disk and storage manager" /></a>
+      <h3><a href="https://github.com/NhatKyAnhPhan/Perfect_DS">PerfectDS</a> <a href="https://github.com/NhatKyAnhPhan/perfectDS/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/perfectDS?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="PerfectDS GitHub stars" /></a></h3>
       <p>Ứng dụng Windows để quản lý phân vùng, theo dõi dung lượng và dọn tệp lưu trữ; có xác nhận thao tác và bảo vệ phân vùng hệ thống.</p>
       <p>
         <img src="https://img.shields.io/badge/Windows_10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 and 11" />
