@@ -15,12 +15,12 @@ jobs:
       contents: write
     steps:
       - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk@v3
         with:
           github_user_name: NhatKyAnhPhan
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23E8B04A&color_dots=%23EBEDF0,%23FFF1D6,%23FCE3A4,%23E8B04A,%23B7791F
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E8B04A&color_dots=%230D1117,%23161B22,%2321262D,%23A97A2C,%23E8B04A
+            dist/github-contribution-grid-snake.gif?color_snake=%23E8B04A&color_dots=%23EBEDF0,%23FFF1D6,%23FCE3A4,%23E8B04A,%23B7791F
+            dist/github-contribution-grid-snake-dark.gif?color_snake=%23E8B04A&color_dots=%230D1117,%23161B22,%2321262D,%23A97A2C,%23E8B04A
 
       - name: Publish snake images
         uses: crazy-max/ghaction-github-pages@v3.1.0

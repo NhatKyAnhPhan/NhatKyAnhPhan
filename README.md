@@ -56,8 +56,8 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake.svg" />
-    <img alt="Hoạt ảnh rắn chạy trên lưới đóng góp GitHub" src="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake.gif" />
+    <img width="100%" alt="Hoạt ảnh rắn chạy trên lưới đóng góp GitHub" src="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake.gif" />
   </picture>
 </div>
