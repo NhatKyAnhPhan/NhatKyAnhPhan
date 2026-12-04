@@ -18,7 +18,7 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/NhatKyAnhPhan/Perfect_DS"><img src=".github/profile/projects/perfectds-cover.gif" width="100%" alt="Animated PerfectDS cover — Windows disk and storage manager" /></a>
-      <h3><a href="https://github.com/NhatKyAnhPhan/Perfect_DS">PerfectDS</a> <a href="https://github.com/NhatKyAnhPhan/Perfect_DS/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/perfectDS?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="PerfectDS GitHub stars" /></a></h3>
+      <h3><a href="https://github.com/NhatKyAnhPhan/Perfect_DS">PerfectDS</a> <a href="https://github.com/NhatKyAnhPhan/Perfect_DS/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/Perfect_DS?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="PerfectDS GitHub stars" /></a></h3>
       <p>Ứng dụng Windows để quản lý phân vùng, theo dõi dung lượng và dọn tệp lưu trữ; có xác nhận thao tác và bảo vệ phân vùng hệ thống.</p>
       <p>
         <img src="https://img.shields.io/badge/Windows_10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 and 11" />
@@ -27,7 +27,7 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/NhatKyAnhPhan/FrostGuard"><img src=".github/profile/projects/frostguard-cover.gif" width="100%" alt="Animated FrostGuard cover — Android app manager powered by Shizuku" /></a>
-      <h3><a href="https://github.com/NhatKyAnhPhan/FrostGuard">FrostGuard</a> <a href="https://github.com/NhatKyAnhPhan/FrostGuard/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/freezing_application?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="FrostGuard GitHub stars" /></a></h3>
+      <h3><a href="https://github.com/NhatKyAnhPhan/FrostGuard">FrostGuard</a> <a href="https://github.com/NhatKyAnhPhan/FrostGuard/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/FrostGuard?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="FrostGuard GitHub stars" /></a></h3>
       <p>Quản lý ứng dụng Android qua Shizuku: đóng băng hoặc rã đông từng ứng dụng, đồng thời theo dõi CPU, RAM, pin và nhiệt độ.</p>
       <p>
         <img src="https://img.shields.io/badge/Android_7%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7 and above" />
