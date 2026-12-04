@@ -21,6 +21,6 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 ### GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NhatKyAnhPhan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8B04A&icon_color=E8B04A&text_color=E6EDF3" alt="Thống kê GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NhatKyAnhPhan&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8B04A&text_color=E6EDF3" alt="Ngôn ngữ sử dụng nhiều nhất" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=github_dark" alt="Thống kê GitHub" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=github_dark" alt="Ngôn ngữ sử dụng theo dung lượng repository" />
 </div>
