@@ -12,6 +12,34 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 
 ---
 
+<h2 align="center"><img src=".github/profile/titles/projects.svg" alt="Ứng dụng tiêu biểu · Featured Apps" /></h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NhatKyAnhPhan/perfectDS"><img src=".github/profile/projects/perfectds-cover.png" width="100%" alt="PerfectDS — Windows disk and storage manager" /></a>
+      <h3><a href="https://github.com/NhatKyAnhPhan/perfectDS">PerfectDS</a> <a href="https://github.com/NhatKyAnhPhan/perfectDS/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/perfectDS?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="PerfectDS GitHub stars" /></a></h3>
+      <p>Ứng dụng Windows để quản lý phân vùng, theo dõi dung lượng và dọn tệp lưu trữ; có xác nhận thao tác và bảo vệ phân vùng hệ thống.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows_10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 and 11" />
+        <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NhatKyAnhPhan/freezing_application"><img src=".github/profile/projects/frostguard-cover.png" width="100%" alt="FrostGuard — Android app manager powered by Shizuku" /></a>
+      <h3><a href="https://github.com/NhatKyAnhPhan/freezing_application">FrostGuard</a> <a href="https://github.com/NhatKyAnhPhan/freezing_application/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/freezing_application?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="FrostGuard GitHub stars" /></a></h3>
+      <p>Quản lý ứng dụng Android qua Shizuku: đóng băng hoặc rã đông từng ứng dụng, đồng thời theo dõi CPU, RAM, pin và nhiệt độ.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android_7%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7 and above" />
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Shizuku-4285F4?style=flat-square" alt="Shizuku" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 <h2 align="center"><img src=".github/profile/titles/stack.svg" alt="Công nghệ · Tech Stack" /></h2>
 
 <div align="center">
