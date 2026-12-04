@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/profile/header.png" width="100%" alt="Logo and profile header for Phan Nhật Kỳ Anh — Windows, Android, 3D games and Web" />
+<img src=".github/profile/header.gif" width="100%" alt="Animated logo and profile header for Phan Nhật Kỳ Anh — Windows, Android, 3D games and Web" />
 
 <h2 align="center"><img src=".github/profile/titles/about.svg" alt="Mr. KyAnh · About" /></h2>
 
@@ -17,7 +17,7 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NhatKyAnhPhan/perfectDS"><img src=".github/profile/projects/perfectds-cover.png" width="100%" alt="PerfectDS — Windows disk and storage manager" /></a>
+      <a href="https://github.com/NhatKyAnhPhan/perfectDS"><img src=".github/profile/projects/perfectds-cover.gif" width="100%" alt="Animated PerfectDS cover — Windows disk and storage manager" /></a>
       <h3><a href="https://github.com/NhatKyAnhPhan/perfectDS">PerfectDS</a> <a href="https://github.com/NhatKyAnhPhan/perfectDS/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/perfectDS?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="PerfectDS GitHub stars" /></a></h3>
       <p>Ứng dụng Windows để quản lý phân vùng, theo dõi dung lượng và dọn tệp lưu trữ; có xác nhận thao tác và bảo vệ phân vùng hệ thống.</p>
       <p>
@@ -26,7 +26,7 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NhatKyAnhPhan/freezing_application"><img src=".github/profile/projects/frostguard-cover.png" width="100%" alt="FrostGuard — Android app manager powered by Shizuku" /></a>
+      <a href="https://github.com/NhatKyAnhPhan/freezing_application"><img src=".github/profile/projects/frostguard-cover.gif" width="100%" alt="Animated FrostGuard cover — Android app manager powered by Shizuku" /></a>
       <h3><a href="https://github.com/NhatKyAnhPhan/freezing_application">FrostGuard</a> <a href="https://github.com/NhatKyAnhPhan/freezing_application/stargazers"><img src="https://img.shields.io/github/stars/NhatKyAnhPhan/freezing_application?style=flat-square&label=Stars&color=E8B04A&logo=github&logoColor=111827" alt="FrostGuard GitHub stars" /></a></h3>
       <p>Quản lý ứng dụng Android qua Shizuku: đóng băng hoặc rã đông từng ứng dụng, đồng thời theo dõi CPU, RAM, pin và nhiệt độ.</p>
       <p>
@@ -52,4 +52,12 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
   <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=gruvbox" alt="Thống kê GitHub" />
   <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=gruvbox" alt="Ngôn ngữ phổ biến theo dung lượng repository" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NhatKyAnhPhan&theme=gruvbox" alt="Biểu đồ hoạt động và đóng góp GitHub" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake.svg" />
+    <img alt="Hoạt ảnh rắn chạy trên lưới đóng góp GitHub" src="https://raw.githubusercontent.com/NhatKyAnhPhan/NhatKyAnhPhan/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
