@@ -43,15 +43,36 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 <h2 align="center"><img src=".github/profile/titles/stack.svg" alt="Công nghệ · Tech Stack" /></h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,kotlin,cs,ts,cpp&theme=dark" alt="Rust, Python, Kotlin, C#, TypeScript, C++" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,python,kotlin,cs,ts,cpp&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,python,kotlin,cs,ts,cpp&theme=light" />
+    <img src="https://skillicons.dev/icons?i=rust,python,kotlin,cs,ts,cpp&theme=light" alt="Rust, Python, Kotlin, C#, TypeScript, C++" />
+  </picture>
 </div>
 
 <h2 align="center"><img src=".github/profile/titles/github.svg" alt="GitHub · Thống kê" /></h2>
 
 <div align="center">
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=gruvbox" alt="Thống kê GitHub" />
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=gruvbox" alt="Ngôn ngữ phổ biến theo dung lượng repository" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NhatKyAnhPhan&theme=gruvbox" alt="Biểu đồ hoạt động và đóng góp GitHub" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=github" />
+    <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NhatKyAnhPhan&theme=github" alt="Thống kê GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=github" />
+    <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NhatKyAnhPhan&theme=github" alt="Ngôn ngữ phổ biến theo dung lượng repository" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NhatKyAnhPhan&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NhatKyAnhPhan&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NhatKyAnhPhan&theme=github" alt="Biểu đồ hoạt động và đóng góp GitHub" />
+  </picture>
+</div>
+
+<div align="center">
+  <p><strong>Contributions in the last year</strong></p>
+  <p><sub>Dec&emsp;&emsp;&emsp;Jan&emsp;&emsp;&emsp;Feb&emsp;&emsp;&emsp;Mar&emsp;&emsp;&emsp;Apr&emsp;&emsp;&emsp;May&emsp;&emsp;&emsp;Jun&emsp;&emsp;&emsp;Jul&emsp;&emsp;&emsp;Aug&emsp;&emsp;&emsp;Sep&emsp;&emsp;&emsp;Oct&emsp;&emsp;&emsp;Nov</sub></p>
 </div>
 
 <div align="center">
