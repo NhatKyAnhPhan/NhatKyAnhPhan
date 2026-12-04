@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/profile/header.gif" width="100%" alt="Animated logo and profile header for Phan Nhật Kỳ Anh — Windows, Android, 3D games and Web" />
+<img src=".github/profile/header.gif" width="100%" alt="Phan Nhật Kỳ Anh profile banner with orbiting logo and subtle falling green code" />
 
 <h2 align="center"><img src=".github/profile/titles/about.svg" alt="Mr. KyAnh · About" /></h2>
 
