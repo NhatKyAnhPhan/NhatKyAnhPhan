@@ -10,6 +10,12 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 
 </div>
 
+<h2 align="center"><img src=".github/profile/titles/stack.svg" alt="Công nghệ · Tech Stack" /></h2>
+
+<div align="center">
+ <img src="https://skillicons.dev/icons?i=rust,python,kotlin,go,cs,ts,cpp&theme=dark" alt="Rust, Python, Kotlin, Go, C#, TypeScript, C++" />
+</div>
+
 ---
 
 <h2 align="center"><img src=".github/profile/titles/projects.svg" alt="Ứng dụng tiêu biểu · Featured Apps" /></h2>
@@ -40,11 +46,7 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
 
 ---
 
-<h2 align="center"><img src=".github/profile/titles/stack.svg" alt="Công nghệ · Tech Stack" /></h2>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,kotlin,cs,ts,cpp&theme=dark" alt="Rust, Python, Kotlin, C#, TypeScript, C++" />
-</div>
 
 <h2 align="center"><img src=".github/profile/titles/github.svg" alt="GitHub · Thống kê" /></h2>
 
