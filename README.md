@@ -44,6 +44,20 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NhatKyAnhPhan/LinkDeck"><img src=".github/profile/projects/linkdeck-cover.gif" width="100%" alt="Animated LinkDeck cover — Windows app connected to a phone" /></a>
+      <h3><a href="https://github.com/NhatKyAnhPhan/LinkDeck">LinkDeck</a></h3>
+      <p>Ứng dụng Windows quản lý và truy cập liên kết, kết nối với điện thoại để đồng bộ và chia sẻ nội dung dễ dàng.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NhatKyAnhPhan/wordquest">WordQuest</a> <img src="https://img.shields.io/badge/Private-6B7280?style=flat-square&logo=github&logoColor=white" alt="Private repository" /></h3>
+      <p>Ứng dụng đang ở chế độ riêng tư. Đăng nhập tài khoản GitHub được cấp quyền để xem repository.</p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 
