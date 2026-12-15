@@ -50,6 +50,14 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
       <a href="https://github.com/NhatKyAnhPhan/LinkDeck"><img src=".github/profile/projects/linkdeck-cover.png" width="100%" alt="LinkDeck cover — Windows app connected to a phone" /></a>
       <h3><a href="https://github.com/NhatKyAnhPhan/LinkDeck">LinkDeck</a></h3>
       <p>Ứng dụng Windows hỗ trợ hiển thị màn hình điện thoại lên desktop và kích hoạt camera cho livestream.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows_10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 and 11" />
+        <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/NhatKyAnhPhan/wordquest"><img src=".github/profile/projects/wordquest-cover.png" width="100%" alt="WordQuest private project cover" /></a>
