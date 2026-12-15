@@ -57,9 +57,16 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NhatKyAnhPhan/wordquest"><img src=".github/profile/projects/wordquest-cover.png" width="100%" alt="WordQuest private project cover" /></a>
-      <h3><a href="https://github.com/NhatKyAnhPhan/wordquest">WordQuest</a> <img src="https://img.shields.io/badge/Private-6B7280?style=flat-square&logo=github&logoColor=white" alt="Private repository" /></h3>
-      <p>Ứng dụng đang ở chế độ riêng tư. Đăng nhập tài khoản GitHub được cấp quyền để xem repository.</p>
+      <a href="https://github.com/NhatKyAnhPhan/WordQuest"><img src=".github/profile/projects/wordquest-cover.png" width="100%" alt="WordQuest private project cover" /></a>
+      <h3><a href="https://github.com/NhatKyAnhPhan/WordQuest">WordQuest</a></h3>
+      <p>Game đoán ô chữ tiếng anh và sổ từ điển có hỗ trợ AI</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android_7%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7 and above" />
+        <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white" alt="TypeScript 7" />
+        <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
+        <img src="https://img.shields.io/badge/Capacitor-7-119EFF?logo=capacitor&logoColor=white" alt="Capacitor 7" />
+      </p>
     </td>
   </tr>
 </table>
