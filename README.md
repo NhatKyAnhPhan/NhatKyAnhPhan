@@ -62,10 +62,10 @@ Phát triển ứng dụng hệ thống cho **Windows và Android**, game **3D**
       <p>Game đoán ô chữ tiếng anh và sổ từ điển có hỗ trợ AI</p>
       <p>
         <img src="https://img.shields.io/badge/Android_7%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7 and above" />
-        <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
-        <img src="https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white" alt="TypeScript 7" />
-        <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
-        <img src="https://img.shields.io/badge/Capacitor-7-119EFF?logo=capacitor&logoColor=white" alt="Capacitor 7" />
+        <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Capacitor-119EFF?logo=capacitor&logoColor=white" alt="Capacitor" />
       </p>
     </td>
   </tr>
